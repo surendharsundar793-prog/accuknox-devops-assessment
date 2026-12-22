@@ -8,5 +8,5 @@ kubectl
 *.log
 .env
 kubeconfig*
-__pycache__/tls/
-response
+__pycache__/
+*.pyc
