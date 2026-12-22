@@ -1,0 +1,12 @@
+tls/
+response
+minikube-linux-amd64
+kubectl
+*.key
+*.pem
+*.crt
+*.log
+.env
+kubeconfig*
+__pycache__/tls/
+response
